@@ -1,0 +1,17 @@
+:root.theme-dark {
+  --accent-color: #ff0070;
+  --background-color: #000028;
+  --title-color: #db00ff;
+  --text-color: #f1b2ce;
+  --title-decor-color: #000028;
+  --section-title-color: #ff0070;
+  --button-hover-color: rgb(255 0 112 / 0.4);
+  --decorated-zone-color: #ff0070;
+  --menu-color: #ff0070;
+  --rec-color: #ff0070;
+  --cover-image: url(../images/cover-image-dark.png);
+}
+
+.theme-dark .header__rec {
+  display: flex;
+}
